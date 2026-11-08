@@ -1,0 +1,56 @@
+/* ==========================================================
+   THEME TOKENS
+   Only colours change between themes — layout never does.
+   ========================================================== */
+:root,
+[data-theme='dark'] {
+  --background: #0b0d12;
+  --background-secondary: #151923;
+  --card-background: #1b202b;
+  --card-elevated: #222836;
+  --text-primary: #f5f7fa;
+  --text-secondary: #aab2c0;
+  --text-muted: #6f7888;
+  --accent: #579bff;
+  --accent-strong: #7cb1ff;
+  --accent-soft: rgba(87, 155, 255, 0.12);
+  --accent-contrast: #0b0d12;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --success: #3ddc97;
+  --warning: #f5b84b;
+  --danger: #ff6b6b;
+  --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+  --shadow-accent: 0 18px 50px -18px rgba(87, 155, 255, 0.45);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --nav-bg: rgba(11, 13, 18, 0.72);
+  --code-bg: #0f1218;
+  --photo-filter: grayscale(0.15) contrast(1.05);
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --background: #f7f8fa;
+  --background-secondary: #ffffff;
+  --card-background: #ffffff;
+  --card-elevated: #f2f4f7;
+  --text-primary: #171b24;
+  --text-secondary: #626b78;
+  --text-muted: #8a929e;
+  --accent: #2867ce;
+  --accent-strong: #1d55b0;
+  --accent-soft: rgba(40, 103, 206, 0.09);
+  --accent-contrast: #ffffff;
+  --border: rgba(23, 27, 36, 0.09);
+  --border-strong: rgba(23, 27, 36, 0.18);
+  --success: #12a46b;
+  --warning: #c77d0a;
+  --danger: #d63c3c;
+  --shadow: 0 24px 60px -28px rgba(23, 27, 36, 0.28);
+  --shadow-accent: 0 18px 50px -18px rgba(40, 103, 206, 0.4);
+  --grid-line: rgba(23, 27, 36, 0.045);
+  --nav-bg: rgba(247, 248, 250, 0.78);
+  --code-bg: #10141c;
+  --photo-filter: none;
+  color-scheme: light;
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamse Saed — Software Engineer &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Hamse Saed Abdi Mohamed, a Software Engineer and Full-Stack Developer from Somaliland building modern web applications, intelligent systems, and practical digital solutions." />
+    <meta name="author" content="Hamse Saed Abdi Mohamed" />
+    <meta name="keywords" content="Hamse Saed, Software Engineer, Full-Stack Developer, React, Python, Flask, Somaliland, Hargeisa, Portfolio" />
+    <meta name="theme-color" content="#0B0D12" />
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hamse Saed — Software Engineer & Full-Stack Developer" />
+    <meta property="og:description" content="Building digital solutions. Exploring intelligent technology. Solving real-world problems." />
+    <meta property="og:image" content="/images/hamse-dark.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Apply the saved theme BEFORE React renders, so the wrong theme never flashes. -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('hamse-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

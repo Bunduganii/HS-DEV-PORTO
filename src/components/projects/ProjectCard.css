@@ -1,0 +1,71 @@
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 4vw, 56px);
+  padding: clamp(22px, 3vw, 36px);
+  background: var(--card-background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transform-origin: top center;
+}
+.project-card:hover { border-color: var(--border-strong); }
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.project-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.project-card__desc { margin: 14px 0 20px; color: var(--text-secondary); font-size: 0.95rem; }
+.project-card__links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 28px; }
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  min-height: 44px;
+}
+a.project-card__link:hover { color: var(--accent); }
+.project-card__link.is-off { color: var(--text-muted); cursor: not-allowed; }
+
+.project-card__visual { perspective: 1000px; min-width: 0; }
+.project-card__tilt { height: 100%; transform-style: preserve-3d; will-change: transform; }
+
+/* shared: tags + status chips */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+  padding: 5px 10px;
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  text-transform: none;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  font-size: 0.62rem;
+  color: var(--text-secondary);
+}
+.status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.status--in-progress { color: var(--warning); }
+.status--completed { color: var(--success); }
+.status--concept { color: var(--accent); }
+.status--academic { color: var(--text-secondary); }
+
+@media (max-width: 900px) {
+  .project-card { grid-template-columns: 1fr; }
+  .project-card__visual { order: -1; }
+}

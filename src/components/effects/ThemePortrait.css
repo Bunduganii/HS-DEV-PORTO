@@ -1,0 +1,80 @@
+.portrait {
+  perspective: 1200px;
+  width: 100%;
+}
+.portrait__tilt {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.portrait__flipper {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  transform-style: preserve-3d;
+}
+.portrait__face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: var(--card-background);
+}
+.portrait__face--back { transform: rotateY(180deg); }
+.portrait__face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: var(--photo-filter);
+  transform: scale(1.02);
+  transition: transform 0.8s var(--ease), filter 0.6s !important;
+}
+.portrait:hover .portrait__face img { transform: scale(1.06); filter: none; }
+
+/* moving light reflection that follows the pointer */
+.portrait__glare {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  pointer-events: none;
+  background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.18), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.4s !important;
+  transform: translateZ(1px);
+}
+.portrait:hover .portrait__glare { opacity: 1; }
+
+.portrait__badge {
+  position: absolute;
+  left: -14px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  font-size: 0.62rem;
+  background: var(--card-background);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  transform: translateZ(60px); /* floats in front of the photo */
+}
+.portrait__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 0 0 var(--success);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--success) 60%, transparent); }
+  70% { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@media (max-width: 480px) {
+  .portrait__badge { left: 10px; }
+}
