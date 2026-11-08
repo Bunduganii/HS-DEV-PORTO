@@ -64,10 +64,14 @@ Every component keeps its CSS in a file next to it (`Navbar.jsx` + `Navbar.css`)
 
 ## Contact form
 
+**Recommended: Web3Forms (no activation step).** Go to https://web3forms.com, enter `hamsessaed@gmail.com` and copy the access key they email you. Put it in `.env` as `VITE_WEB3FORMS_KEY=...` (and in Vercel → Settings → Environment Variables). Every message then goes straight to Gmail.
+
+Without a key, the form falls back to the options below.
+
 It works out of the box through **FormSubmit**, with no account needed.
 **The first message sent triggers an activation email to `hamsessaed@gmail.com`. Click "Activate Form" in that email**, and every message after that is delivered.
 
-To use **EmailJS** instead (recommended for production):
+To use **EmailJS** instead:
 1. Create a free account at emailjs.com, add an email service and a template that uses `{{from_name}}`, `{{reply_to}}`, `{{subject}}`, `{{message}}`.
 2. Copy `.env.example` → `.env` and fill `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`.
 3. On Vercel, add the same three variables under *Project → Settings → Environment Variables*.
