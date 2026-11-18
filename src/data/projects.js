@@ -80,7 +80,10 @@ export const projects = [
     tech: ['Python', 'YOLOv8', 'OCR'],
     repo: null,
     demo: null,
-    screenshots: [],
+    cover: { src: '/projects/anpr/login.webp', alt: 'ANPR vehicle intelligence system secure login screen over a city traffic scene' },
+    screenshots: [
+      { src: '/projects/anpr/login.webp', alt: 'ANPR system secure login screen: Next-Generation Vehicle Intelligence' },
+    ],
     overview:
       'A computer vision project focused on automatically detecting and recognizing vehicle license plates from images, applying image processing techniques to a practical automation problem relevant to traffic monitoring and security use cases.',
     problem:
@@ -105,41 +108,44 @@ export const projects = [
     ],
   },
   {
-    slug: 'brvms-biometric',
+    slug: 'sfiis',
     number: '03',
-    category: 'Identity / Security',
-    title: 'BRVMS Biometric Registration & Verification',
-    shortTitle: 'BRVMS',
+    category: 'Security / Facial Identification',
+    title: 'SFIIS — Somaliland Facial Investigation & Identification System',
+    shortTitle: 'SFIIS',
     status: 'in-progress',
     preview: 'brvms',
     description:
-      'An offline-first biometric registration and verification management system concept for employee registration, identity verification, and centralized records management.',
-    tech: ['React.js', 'Python', 'Flask', 'MySQL'],
+      'A secure investigation and evidence management platform designed to support controlled digital identification research and evidence review, running in a protected local environment for authorized personnel.',
+    tech: ['React.js', 'Python', 'Computer Vision'],
     repo: null,
     demo: null,
-    screenshots: [],
+    cover: { src: '/projects/sfiis/login.webp', alt: 'SFIIS secure sign-in screen with a facial landmark mesh illustration' },
+    screenshots: [
+      { src: '/projects/sfiis/login.webp', alt: 'SFIIS secure investigation platform sign-in screen' },
+    ],
     overview:
-      'A system concept for registering employees with biometric data, verifying identity, and keeping records in one central place — designed to keep working where internet connectivity is unreliable.',
+      'SFIIS (Somaliland Facial Investigation & Identification System) is a secure investigation and evidence management platform. It is designed to support controlled digital identification research and evidence review, with access restricted to authorized personnel in a local system environment.',
     problem:
-      'Organisations that register and verify people in the field cannot always rely on a stable connection, yet still need consistent, centralised records.',
+      'Investigation teams need a controlled, auditable place to manage evidence and carry out digital identification work, where access is limited to authorized staff and data stays inside a secure local environment.',
     objectives: [
-      'Employee registration with biometric enrolment',
-      'Identity verification against registered records',
-      'Centralised records management',
-      'Offline-first operation with later synchronisation',
+      'Secure sign-in restricted to authorized personnel',
+      'Evidence management and review workflows',
+      'Controlled digital (facial) identification research',
+      'Operation in a secure local system environment',
     ],
     contribution:
-      'System concept, architecture and design: data model, offline-first approach, and the planned React.js / Flask / MySQL stack.',
+      'Designing and developing the platform: the secure access flow, the interface, and the identification and evidence review features.',
     implementation: [
-      'React.js interface for registration and verification',
-      'Python / Flask API for records and verification logic',
-      'MySQL database for centralised records',
-      'Offline-first design: capture locally, synchronise when online',
+      'Secure authentication for official users',
+      'Evidence management and review interface',
+      'Facial identification workflow using computer vision',
+      'Local deployment so sensitive data stays on-premises',
     ],
     challenges: [
       {
-        challenge: 'Keeping records consistent when devices work offline.',
-        solution: 'Planned local capture with a synchronisation step to the central database when a connection is available.',
+        challenge: 'Sensitive investigation data must not leave a controlled environment.',
+        solution: 'Designed to run in a secure local system environment with access limited to authorized personnel.',
       },
     ],
   },
