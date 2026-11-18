@@ -116,8 +116,8 @@ export const projects = [
     status: 'in-progress',
     preview: 'brvms',
     description:
-      'A secure investigation and evidence management platform designed to support controlled digital identification research and evidence review, running in a protected local environment for authorized personnel.',
-    tech: ['React.js', 'Python', 'Computer Vision'],
+      'A facial identification and investigation system that helps authorized investigators find potential matches: upload a photo to search a registered face gallery, or extract faces from CCTV footage and compare them against it.',
+    tech: ['React.js', 'CSS', 'Python', 'Flask', 'PostgreSQL', 'OpenCV', 'InsightFace'],
     repo: null,
     demo: null,
     cover: { src: '/projects/sfiis/login.webp', alt: 'SFIIS secure sign-in screen with a facial landmark mesh illustration' },
@@ -125,22 +125,24 @@ export const projects = [
       { src: '/projects/sfiis/login.webp', alt: 'SFIIS secure investigation platform sign-in screen' },
     ],
     overview:
-      'SFIIS (Somaliland Facial Investigation & Identification System) is a secure investigation and evidence management platform. It is designed to support controlled digital identification research and evidence review, with access restricted to authorized personnel in a local system environment.',
+      'SFIIS (Somaliland Facial Investigation & Identification System) helps authorized investigators identify potential matches from two sources: Image-to-Image (upload a photograph and search a registered face gallery) and CCTV-to-Gallery (extract faces from CCTV footage and compare them against the gallery). The MVP runs locally on CPU only, with access restricted to authorized personnel.',
     problem:
       'Investigation teams need a controlled, auditable place to manage evidence and carry out digital identification work, where access is limited to authorized staff and data stays inside a secure local environment.',
     objectives: [
-      'Secure sign-in restricted to authorized personnel',
-      'Evidence management and review workflows',
-      'Controlled digital (facial) identification research',
-      'Operation in a secure local system environment',
+      'Image-to-Image search: upload a photo and search the registered face gallery',
+      'CCTV-to-Gallery search: extract faces from CCTV footage and compare them to the gallery',
+      'Case and record management for investigators',
+      'Secure access for authorized personnel only',
+      'Local, CPU-only MVP — no cloud or GPU required',
     ],
     contribution:
-      'Designing and developing the platform: the secure access flow, the interface, and the identification and evidence review features.',
+      'Designing and developing the system end-to-end: React.js interface, Python/Flask API, PostgreSQL data model, and the OpenCV + InsightFace recognition pipeline.',
     implementation: [
-      'Secure authentication for official users',
-      'Evidence management and review interface',
-      'Facial identification workflow using computer vision',
-      'Local deployment so sensitive data stays on-premises',
+      'React.js + CSS investigator dashboard',
+      'Python + Flask API for business logic and search requests',
+      'PostgreSQL storing users, cases and records',
+      'OpenCV to detect and extract faces from photos and CCTV frames',
+      'InsightFace to generate face embeddings and compare them against the gallery',
     ],
     challenges: [
       {
