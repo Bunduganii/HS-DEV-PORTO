@@ -10,7 +10,8 @@ import { site } from '../config/site';
  * 3) FormSubmit — fallback with no setup; the owner clicks "Activate" once.
  */
 const env = import.meta.env;
-const WEB3FORMS_KEY = env.VITE_WEB3FORMS_KEY;
+// Accepts both spellings of the variable name
+const WEB3FORMS_KEY = env.VITE_WEB3FORMS_KEY || env.VITE_WEB3FORM_KEY;
 const EMAILJS = {
   serviceId: env.VITE_EMAILJS_SERVICE_ID,
   templateId: env.VITE_EMAILJS_TEMPLATE_ID,
